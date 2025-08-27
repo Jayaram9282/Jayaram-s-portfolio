@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jayaram | Portfolio</title>
+  <style>
+    /* Reset */
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f9fafc;
+      color: #333;
+      line-height: 1.6;
+    }
+    a {text-decoration:none; color:inherit;}
+    ul {list-style:none;}
+
+    /* Navbar */
+    header {
+      position: fixed;
+      top:0; left:0; right:0;
+      background: #fff;
+      box-shadow:0 2px 5px rgba(0,0,0,0.1);
+      z-index:1000;
+    }
+    nav {
+      max-width: 1100px;
+      margin:auto;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:15px 20px;
+    }
+    nav .logo {
+      font-weight:700;
+      font-size:1.3rem;
+      color:#2563eb;
+    }
+    nav ul {display:flex; gap:20px;}
+    nav ul li a {font-size:0.95rem; font-weight:500; color:#555;}
+    nav ul li a:hover {color:#2563eb;}
+
+    /* Hero */
+    .hero {
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      background:linear-gradient(135deg,#2563eb,#7c3aed);
+      color:#fff;
+      padding:20px;
+    }
+    .hero h1 {font-size:3rem; margin-bottom:15px;}
+    .hero p {max-width:600px; margin:auto; font-size:1.1rem;}
+    .hero .btn {
+      display:inline-block;
+      margin-top:25px;
+      padding:12px 28px;
+      border-radius:30px;
+      background:#fff;
+      color:#2563eb;
+      font-weight:600;
+      transition:.3s;
+    }
+    .hero .btn:hover {background:#f1f5f9;}
+
+    /* Section */
+    section {
+      max-width:1100px;
+      margin:auto;
+      padding:80px 20px;
+    }
+    section h2 {
+      text-align:center;
+      font-size:2rem;
+      color:#2563eb;
+      margin-bottom:40px;
+    }
+
+    /* About */
+    .about p {
+      max-width:700px;
+      margin:auto;
+      text-align:center;
+      font-size:1.05rem;
+      color:#444;
+    }
+
+    /* Skills */
+    .skills-list {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+      gap:15px;
+      text-align:center;
+    }
+    .skill {
+      padding:15px;
+      background:#fff;
+      border-radius:12px;
+      box-shadow:0 3px 6px rgba(0,0,0,0.05);
+      transition:.3s;
+      font-weight:500;
+    }
+    .skill:hover {transform:translateY(-5px); background:#2563eb; color:#fff;}
+
+    /* Projects */
+    .projects {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+    .project {
+      background:#fff;
+      border-radius:12px;
+      overflow:hidden;
+      box-shadow:0 4px 8px rgba(0,0,0,0.08);
+      transition:.3s;
+    }
+    .project img {width:100%; display:block;}
+    .project .info {padding:15px;}
+    .project h3 {margin-bottom:10px; font-size:1.2rem; color:#2563eb;}
+    .project p {font-size:0.95rem; color:#555;}
+    .project:hover {transform:translateY(-6px);}
+
+    /* Contact */
+    .contact {
+      text-align:center;
+    }
+    .contact p {margin-bottom:20px;}
+    .contact a {
+      display:inline-block;
+      margin:8px;
+      padding:10px 20px;
+      border-radius:25px;
+      border:2px solid #2563eb;
+      color:#2563eb;
+      font-weight:600;
+      transition:.3s;
+    }
+    .contact a:hover {
+      background:#2563eb;
+      color:#fff;
+    }
+
+    /* Footer */
+    footer {
+      text-align:center;
+      padding:25px;
+      background:#111827;
+      color:#f9fafc;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <div class="logo">JAYARAM</div>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div>
+      <h1>Hi, I'm Jayaram</h1>
+      <p>A passionate frontend developer crafting fast, responsive, and user-friendly websites.</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I'm Jayaram, a self-driven developer from India who loves building clean UIs and smooth interactions.
+      I enjoy solving problems, learning new technologies, and creating digital experiences that users love.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">React</div>
+      <div class="skill">Python</div>
+      <div class="skill">Git</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <img src="https://via.placeholder.com/400x200" alt="Project 1">
+        <div class="info">
+          <h3>SmartShop</h3>
+          <p>An eCommerce UI with product listings and shopping cart feature.</p>
+        </div>
+      </div>
+      <div class="project">
+        <img src="https://via.placeholder.com/400x200" alt="Project 2">
+        <div class="info">
+          <h3>TaskFlow</h3>
+          <p>A Kanban board app with drag & drop task management.</p>
+        </div>
+      </div>
+      <div class="project">
+        <img src="https://via.placeholder.com/400x200" alt="Project 3">
+        <div class="info">
+          <h3>DevBlog</h3>
+          <p>A static blog platform built with Markdown and responsive design.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Interested in working together? Reach out through any of the platforms below:</p>
+    <a href="mailto:youremail@example.com">Email</a>
+    <a href="#">LinkedIn</a>
+    <a href="#">GitHub</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Jayaram | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
